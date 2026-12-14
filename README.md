@@ -1,21 +1,22 @@
 # AI Trip Planner
 
-A Python command-line prototype for planning a trip around local festivals. Browse events by country or month, compare seasonal highlights or answer prompts to build a personalized itinerary.
+## Overview
 
-**Key technologies** · Python 3, the standard library and a bundled festival dataset.
+Plan a trip around a festival instead of starting with a destination. This command-line prototype filters festivals by month or country and suggests an itinerary based on your preferences and budget.
 
-## How to run
+## Tech stack
 
-From the repository root, run these commands with Python 3 installed.
+Python 3 and the standard library. The [festival data](OneDrive/Desktop/Ai-Trip-planner--main/festival_data.py) and [planning logic](OneDrive/Desktop/Ai-Trip-planner--main/trip_planner.py) are bundled with the application.
+
+## Quick start
 
 ```sh
-cd OneDrive/Desktop/Ai-Trip-planner--main
+git clone https://github.com/Ash1971-sys/AI-Trip-Planner.git
+cd AI-Trip-Planner/OneDrive/Desktop/Ai-Trip-planner--main
 python main.py
 ```
 
-The prototype uses the Python standard library. Start by exploring festivals for a month, then use a destination from the results when planning a trip.
-
-## Sample output
+## Preview
 
 Choose **2** (Explore World Festivals), then **1** (Month), and enter **March**. The first two results in the bundled dataset are shown below.
 
@@ -36,12 +37,4 @@ Choose **2** (Explore World Festivals), then **1** (Month), and enter **March**.
 ------------------------------
 ```
 
-## How it works
-
-| File | Responsibility |
-| --- | --- |
-| [main.py](OneDrive/Desktop/Ai-Trip-planner--main/main.py) | Displays the menu and collects travel preferences |
-| [trip_planner.py](OneDrive/Desktop/Ai-Trip-planner--main/trip_planner.py) | Builds the itinerary and estimates costs |
-| [festival_data.py](OneDrive/Desktop/Ai-Trip-planner--main/festival_data.py) | Supplies festival listings for the country and month filters |
-
-Dates come from the bundled data. Costs are estimates and can vary between runs. The prototype does not make reservations or check live availability.
+The dates come from the bundled data. Costs are estimates. The prototype does not check live availability or make bookings.
